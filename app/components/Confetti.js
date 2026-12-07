@@ -14,10 +14,8 @@ export default function Confetti() {
     // Ao terminar a animação, o efeito é limpo e o listener de resize removido.
     if (done) return;
 
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setDone(true);
-      return;
-    }
+    // Sem animação: `size` continua null e o componente não renderiza nada.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     function updateSize() {
       setSize({ width: window.innerWidth, height: window.innerHeight });
