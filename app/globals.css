@@ -5,13 +5,37 @@ body {
   align-items: center;
   justify-content: center;
   font-family: Arial, Helvetica, sans-serif;
+  color: #24292f;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
+.under-construction {
+  max-width: 720px;
+  padding: 2rem;
   text-align: center;
-  text-transform: uppercase;
+}
+
+.under-construction h1 {
   font-size: 3rem;
+  text-transform: uppercase;
+  margin: 0 0 1.5rem;
+}
+
+.under-construction .lead {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  margin: 0 0 2rem;
+}
+
+.under-construction .total {
+  font-size: 1.1rem;
+  margin: 0 0 1.5rem;
+}
+
+.under-construction .total strong {
+  font-size: 1.6rem;
+}
+
+.under-construction a {
+  color: #0969da;
   font-weight: bold;
 }
